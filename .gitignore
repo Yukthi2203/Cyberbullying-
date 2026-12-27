@@ -1,0 +1,35 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+node_modules/
+
+# IDE
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+.streamlit/secrets.toml
+# Model weights and local data
+saved_model/
+models/
+*.safetensors
+*.bin
+*.pt
+data_5class/
+results/*.npy
+
+# Local database
+rio_database.db
